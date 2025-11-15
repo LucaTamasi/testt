@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body class="dark-theme">
+<header class="main-header">
+    <div class="logo">Mi Portfolio</div>
+
+    <nav class="main-nav">
+        <a href="index.html">Inicio</a>
+        <a href="contacto.html" class="active">Contacto</a>
+        <a href="sobre-mi.html">Sobre mí</a>
+    </nav>
+
+    <div class="controls">
+        <button id="fontDecrease" class="small-btn">A-</button>
+        <button id="fontIncrease" class="small-btn">A+</button>
+        <button id="toggleTheme" class="small-btn">🌙/☀️</button>
+    </div>
+</header>
+
+<main>
+    <section class="section contact-section">
+        <div class="card contact-card">
+            <h2>Contacto</h2>
+
+            <form id="contactForm" novalidate>
+                <label for="name">Nombre:</label>
+                <input type="text" id="name" name="name" placeholder="Tu nombre completo">
+                <span class="error" id="nameError"></span>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="tunombre@example.com">
+                <span class="error" id="emailError"></span>
+
+                <label for="message">Mensaje:</label>
+                <textarea id="message" name="message" rows="4" placeholder="Escribí tu consulta"></textarea>
+                <span class="error" id="messageError"></span>
+
+                <button type="submit" class="btn">Enviar</button>
+            </form>
+        </div>
+    </section>
+</main>
+
+<footer class="main-footer">
+    <p>© 2025 - Tu Nombre</p>
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"
+        integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo="
+        crossorigin="anonymous"></script>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Inicio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body class="dark-theme">
+<header class="main-header">
+    <div class="logo">Mi Portfolio</div>
+
+   <nav class="main-nav">
+        <a href="index.html">Inicio</a>
+        <a href="contacto.html" class="active">Contacto</a>
+        <a href="sobre-mi.html">Sobre mí</a>
+    </nav>
+
+    <div class="controls">
+        <button id="fontDecrease" class="small-btn">A-</button>
+        <button id="fontIncrease" class="small-btn">A+</button>
+        <button id="toggleTheme" class="small-btn">🌙/☀️</button>
+    </div>
+</header>
+
+<main>
+    <!-- HERO -->
+    <section id="inicio" class="hero-section">
+        <div class="hero-text">
+            <h1>Hola, mi nombre es <span>Tu Nombre</span></h1>
+            <p>
+                Soy desarrollador / estudiante de software con experiencia en HTML, CSS y JavaScript.
+                Me interesa el desarrollo web y estoy en constante aprendizaje.
+            </p>
+        </div>
+        <div class="hero-photo">
+            <!-- Cambiá la ruta por tu foto -->
+            <img src="img/foto-perfil.jpg" alt="Foto de perfil">
+        </div>
+    </section>
+
+    <!-- CONTACTO RÁPIDO -->
+    <section class="contact-info-section">
+        <div class="card contact-card">
+            <h2>Contacto rápido</h2>
+            <p>Podés escribirme usando el formulario de contacto.</p>
+            <p><strong>Email:</strong> tunombre@example.com</p>
+            <p><strong>Teléfono:</strong> (+54) 11-0000-0000</p>
+            <a class="btn" href="contacto.html">Ir al formulario</a>
+        </div>
+    </section>
+
+    <!-- CURRÍCULUM / CONOCIMIENTOS -->
+    <section id="curriculum" class="section">
+        <h2>Conocimientos</h2>
+        <div class="skills-grid">
+            <div class="skill-pill">HTML5</div>
+            <div class="skill-pill">CSS3</div>
+            <div class="skill-pill">JavaScript</div>
+            <div class="skill-pill">C++</div>
+            <div class="skill-pill">SQL</div>
+            <div class="skill-pill">Git / GitHub</div>
+        </div>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section id="proyectos" class="section">
+        <h2>Proyectos</h2>
+
+        <div class="projects-grid">
+            <article class="project-card">
+                <div class="project-image">
+                    <img src="img/proyecto1.png" alt="Proyecto 1">
+                </div>
+                <div class="project-content">
+                    <h3>Proyecto 1</h3>
+                    <p>
+                        Breve descripción del proyecto. Explicá qué hace y qué tecnologías usaste.
+                    </p>
+                    <p class="project-date">Agosto 2024</p>
+                    <a class="btn" href="#" target="_blank">Ver proyecto</a>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <div class="project-image">
+                    <img src="img/proyecto2.png" alt="Proyecto 2">
+                </div>
+                <div class="project-content">
+                    <h3>Proyecto 2</h3>
+                    <p>
+                        Otro proyecto para mostrar. Podés linkear al repo de GitHub o a GitHub Pages.
+                    </p>
+                    <p class="project-date">Junio 2023</p>
+                    <a class="btn" href="#" target="_blank">Ver proyecto</a>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- CERTIFICADOS -->
+    <section id="certificados" class="section">
+        <h2>Certificados</h2>
+        <div class="certificados-list">
+            <div class="cert-pill">Certificado 1</div>
+            <div class="cert-pill">Certificado 2</div>
+            <div class="cert-pill">Certificado 3</div>
+        </div>
+    </section>
+</main>
+
+<footer class="main-footer">
+    <p>© 2025 - Tu Nombre</p>
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"
+        integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo="
+        crossorigin="anonymous"></script>
+<script src="script.js"></script>
+</body>
+</html>
